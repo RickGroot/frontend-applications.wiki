@@ -2,4 +2,5 @@
 Deze wiki omschrijft hoe ik bezig ben gegaan met react en d3. Ik beschrijf hier de progress, patterns en mijn code. De d3 code en vormgeving heb ik mijn [Frontend Data](https://github.com/Rickert41/frontend-data) repository geïmporteerd.
 
 ## Inhoud
-* [#1 Starten met React]()
+* [#1 Starten met React](https://github.com/Rickert41/frontend-applications/wiki/%231-Starten-met-React)
+* [#2 Components](https://github.com/Rickert41/frontend-applications/wiki/%232-Components)
