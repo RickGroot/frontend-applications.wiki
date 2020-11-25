@@ -48,4 +48,4 @@ function App() {
 
 export default App;
 ```
-In de return maak ik dus gebruik van JSX. Hiermee kan ik de HTML syntax gebruiken binnen mijn Javascript, componenten inladen en dingen dynamischer maken door middel van javascript toevoegen aan bijvoorbeeld een class. In het voorbeeld maak ik ook gebruik van verschillende componenten, zoals <Barchart />. Dit leg ik uit bij [#2 Components]().
+In de return maak ik dus gebruik van JSX. Hiermee kan ik de HTML syntax gebruiken binnen mijn Javascript, componenten inladen en dingen dynamischer maken door middel van javascript toevoegen aan bijvoorbeeld een class. In het voorbeeld maak ik ook gebruik van verschillende componenten, zoals <Barchart />. Dit leg ik uit bij [#2 Components](https://github.com/Rickert41/frontend-applications/wiki/%232-Components).
