@@ -26,7 +26,7 @@ function Barchart() {
 
 export default Barchart; //gets imported at app.js
 ```
-Door deze code uit te voeren hebben we een svg gerenderd met een id 'bar', maar hier zit nog geen content in. De code voor de barchart heb ik al eerder gemaakt door middel van d3 en moet ik nu toevoegen aan mijn svg. Hoe ik dit heb omgezet staat verder uitgelegd in [#3 D3 naar react](). 
+Door deze code uit te voeren hebben we een svg gerenderd met een id 'bar', maar hier zit nog geen content in. De code voor de barchart heb ik al eerder gemaakt door middel van d3 en moet ik nu toevoegen aan mijn svg. Hoe ik dit heb omgezet staat verder uitgelegd in [#3 D3 naar react](https://github.com/Rickert41/frontend-applications/wiki/%233-D3-naar-react). 
 ```jsx
 import React, { useEffect } from 'react';
 import loadBar from './data/bar'
