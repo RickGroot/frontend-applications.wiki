@@ -3,7 +3,7 @@ Om met mijn project te beginnen heb ik gebruik gemaakt van de *create-react-app*
 
 # index.js en App.js
 Mijn twee hoofd files zijn index en App.js. Met de index file render ik mijn data op de HTML pagina, zodat het te zien is in de browser. Dit is niet veel code, maar zonder deze code wordt er niets gerenderd en is er dus ook niets te zien. Bovenaan deze file wordt mijn App.js geïmporteerd, samen met een aantal andere dingen zoals wat styling, react en reactDOM.
-```js
+```jsx
 import React from 'react';
 import ReactDOM from 'react-dom';
 import './index.css';
@@ -21,7 +21,7 @@ reportWebVitals();
 ```
 
 Vervolgens schrijf ik in mijn App.js de hoofdstructuur voor mijn HTML. Dit betekent dus p elementen en headings etc. Deze dingen worden allemaal gereturnd, en vervolgens gerenderd door mijn index.js. Ook bij deze file moet ik weer react importeren, en nog een CSS bestand. Het CSS bestand die ik gebruik is van een eerdere repo, en bevat alle CSS voor de hele pagina.
-```js
+```jsx
 import React from 'react';
 import Barchart from './charts/barchart';
 import Mapchart from './charts/mapchart';
