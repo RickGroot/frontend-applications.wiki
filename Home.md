@@ -7,3 +7,4 @@ Deze wiki omschrijft hoe ik bezig ben gegaan met react en d3. Ik beschrijf hier 
 * [#3 D3 naar react](https://github.com/Rickert41/frontend-applications/wiki/%233-D3-naar-react)
 * [#4 Localstorage](https://github.com/Rickert41/frontend-applications/wiki/%234-Localstorage)
 * [#5 Deploying](https://github.com/Rickert41/frontend-applications/wiki/%235-Deploying)
+* [#6 Mijn ervaringen](https://github.com/Rickert41/frontend-applications/wiki/%236-Mijn-ervaringen)
